@@ -7,9 +7,8 @@ Pequeno projeto criando um jogo da memória usando caracteres de emojis como ilu
 
 ### Tecnologias Utilizadas
 
-- HTML5 e CSS3 para a estrutura e aparência do jogo;
-- JavaScript para a lógica de programação e interações;
-- Imagem de background utilizada está disponível em <a href="https://www.freepik.com/free-vector/positive-reactions-with-empty-space-background_10503421.htm#query=emoji%20background&position=2&from_view=keyword&track=ais&uuid=c46f82c1-1712-4de4-b8e0-384c6e5e85c7">freepik.com</a>
+[![Stacks](https://skillicons.dev/icons?i=html,css,javascript)](https://skillicons.dev)
+
 
 ### Como Jogar
 
@@ -21,7 +20,9 @@ Pequeno projeto criando um jogo da memória usando caracteres de emojis como ilu
 - Adição de um favicon;
 - Favicon aleatório a cada reload na página;
 - Alteração na identidade visual e nos emojis selecionados.
+- Imagem de background utilizada está disponível em [freepik.com](https://www.freepik.com/free-vector/positive-reactions-with-empty-space-background_10503421.htm#query=emoji%20background&position=2&from_view=keyword&track=ais&uuid=c46f82c1-1712-4de4-b8e0-384c6e5e85c7)
 
+  
 ### Contribuições
 
 Sintam-se livres para adicionar recursos, corrigir problemas, polir o código ou usá-lo de referência.
@@ -32,4 +33,4 @@ Este jogo foi desenvolvido como parte de um projeto educacional da Digital Innov
 
 ---
 
-Não se esqueça de visitar o <a href="https://github.com/digitalinnovationone/js-emoji-memory-game">repositório original da DIO</a> e deixar uma ⭐️ caso goste.
+Não se esqueça de visitar o [repositório original da DIO](https://github.com/digitalinnovationone/js-emoji-memory-game) e deixar uma ⭐️ caso goste.
